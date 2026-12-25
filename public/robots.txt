@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aviator-bet-beta.vercel.app/sitemap.xml
